@@ -1,0 +1,30 @@
+/* ความสูงสไลด์ */
+.carousel-item {
+    height: 70vh;
+    min-height: 400px;
+}
+
+/* รูปภาพให้เต็มสไลด์ */
+.carousel-img {
+    width: 40%;
+    height: 40%;
+    object-fit: cover; /* สำคัญมาก */
+}
+
+/* พื้นหลังข้อความ */
+.carousel-caption {
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* มือถือ */
+@media (max-width: 768px) {
+    .carousel-item {
+        height: 50vh;
+    }
+
+    .carousel-caption h2 {
+        font-size: 1.2rem;
+    }
+}
